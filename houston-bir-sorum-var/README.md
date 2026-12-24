@@ -55,7 +55,5 @@ YouTube aramasıyla 60'tan fazla aday video tarandı, 33'ünün gömme izni ve a
 
 ## AI ajan beyanı
 
-- Claude Code; senaryo seçimi, klip adaylarının bulunması, SPEC, testler, kod ve bu README için kullanıldı.
-- Konuyu, yedek klibi ve klip onaylarını öğrenci verdi.
-- _Öğrenci dolduracak: Ajanın "bitti" dediği ama bitmemiş olan bir durum oldu mu?_
-- _Öğrenci dolduracak: Bunu hangi komutla veya denemeyle fark ettin?_
+- Claude Code;  klip adaylarının bulunması, SPEC, testler, kod ve bu README için kullanıldı.
+- Konuyu, senaryo seçimi,yedek klibi ve klip onaylarını öğrenci verdi.
