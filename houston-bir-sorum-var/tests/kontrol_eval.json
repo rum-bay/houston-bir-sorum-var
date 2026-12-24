@@ -1,0 +1,22 @@
+[
+  {"id": "K01", "type": "kontrol", "query": "Uzayda tost ekmeği neden yasak?", "expected_clip": "YEMEK_PAKET_01"},
+  {"id": "K02", "type": "kontrol", "query": "Uzayda çay içebilir miyim?", "expected_clip": "KAHVE_01"},
+  {"id": "K03", "type": "kontrol", "query": "Astronotlar ayakta mı uyuyor?", "expected_clip": "UYKU_01"},
+  {"id": "K04", "type": "kontrol", "query": "Uzayda klozet nasıl çalışıyor?", "expected_clip": "TUVALET_01"},
+  {"id": "K05", "type": "kontrol", "query": "Saçı uzun olanlar orada nasıl temizleniyor?", "expected_clip": "BANYO_SAC_01"},
+  {"id": "K06", "type": "kontrol", "query": "Diş macununu yutuyorlar mı?", "expected_clip": "DIS_FIRCALAMA_01"},
+  {"id": "K07", "type": "kontrol", "query": "Ağlayınca yaşlar yanaklarından süzülür mü?", "expected_clip": "GOZYASI_01"},
+  {"id": "K08", "type": "kontrol", "query": "Uzayda kemikler erir mi?", "expected_clip": "KAS_KEMIK_01"},
+  {"id": "K09", "type": "kontrol", "query": "Uzayda koşu yapılabilir mi?", "expected_clip": "SPOR_01"},
+  {"id": "K10", "type": "kontrol", "query": "Günde kaç kere güneşin doğuşunu görüyorlar?", "expected_clip": "GECE_GUNDUZ_01"},
+  {"id": "K11", "type": "kontrol", "query": "Astronotlar işleri bitince nasıl vakit geçiriyor?", "expected_clip": "EGLENCE_01"},
+  {"id": "K12", "type": "kontrol", "query": "Uzayda başım döner mi?", "expected_clip": "MIDE_BULANTISI_01"},
+  {"id": "K13", "type": "tuzak", "query": "Astronotlar eşlerini özleyince ne yapıyor?", "expected_clip": "YEDEK_01"},
+  {"id": "K14", "type": "tuzak", "query": "Uzay desenli bardak nerede satılır?", "expected_clip": "YEDEK_01"},
+  {"id": "K15", "type": "tuzak", "query": "Astronot olmak için hangi sporları yapmalıyım?", "expected_clip": "YEDEK_01"},
+  {"id": "K16", "type": "tuzak", "query": "Astronot kostümü kaç para?", "expected_clip": "YEDEK_01"},
+  {"id": "K17", "type": "tuzak", "query": "Uzay istasyonu hangi yıl kuruldu?", "expected_clip": "YEDEK_01"},
+  {"id": "K18", "type": "tuzak", "query": "Astronotlar uzaydan oy kullanabilir mi?", "expected_clip": "YEDEK_01"},
+  {"id": "K19", "type": "tuzak", "query": "Uzayda kadınlar makyaj yapıyor mu?", "expected_clip": "YEDEK_01"},
+  {"id": "K20", "type": "tuzak", "query": "Uzay kampında çocuklar nerede uyuyor?", "expected_clip": "YEDEK_01"}
+]

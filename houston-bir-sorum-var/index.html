@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="description" content="Uzayda günlük yaşamı sor, astronotların cevap verdiği video anını izle.">
+  <title>Houston, Bir Sorum Var</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='7' fill='%23f2a541'/><ellipse cx='16' cy='16' rx='15' ry='5' fill='none' stroke='%2323312d' stroke-width='2' transform='rotate(-25 16 16)'/></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="konsol">
+    <header>
+      <h1>Houston, bir sorum var</h1>
+      <p>Uzayda günlük yaşamı sor, cevabın verildiği video anını izle.</p>
+    </header>
+
+    <section class="ekran" id="ekran" data-durum="bos" aria-live="polite">
+      <div class="katman bos">
+        <p class="buyuk">Hat açık.</p>
+        <p>Sorunu aşağıya yaz ya da örneklerden birini seç.</p>
+      </div>
+
+      <div class="katman bekleme">
+        <svg viewBox="0 0 600 200" aria-hidden="true">
+          <g class="izgara">
+            <path d="M0 50H600M0 100H600M0 150H600M100 0V200M200 0V200M300 0V200M400 0V200M500 0V200"/>
+          </g>
+          <path class="iz" id="yorunge" d="M0 100C50 20 100 20 150 100S250 180 300 100S400 20 450 100S550 180 600 100"/>
+          <circle class="istasyon" r="7"><animateMotion dur="2.6s" repeatCount="indefinite"><mpath href="#yorunge"/></animateMotion></circle>
+        </svg>
+        <p>Yörüngeyle bağlantı kuruluyor…</p>
+      </div>
+
+      <div class="katman klip" id="klip"></div>
+
+      <div class="katman not">
+        <p class="buyuk" id="not-baslik"></p>
+        <p id="not-metin"></p>
+      </div>
+    </section>
+
+    <p class="yedek-etiketi" id="yedek-etiketi" hidden>Houston bu soruyu çözemedi. Bu konuda klibimiz yok.</p>
+
+    <section class="telemetri" id="telemetri" hidden>
+      <h2 id="baslik"></h2>
+      <p id="ozet" hidden></p>
+      <dl>
+        <div><dt>Neden bu klip?</dt><dd id="neden"></dd></div>
+        <div><dt>Karar katmanı</dt><dd id="katman"></dd></div>
+        <div><dt>Gecikme</dt><dd id="gecikme"></dd></div>
+        <div id="kaynak-satiri"><dt>Kaynak</dt><dd><a id="kaynak" target="_blank" rel="noopener"></a></dd></div>
+      </dl>
+      <button type="button" class="ikincil" id="tekrar">Klibi baştan oynat</button>
+    </section>
+
+    <form id="form">
+      <label for="soru">Sorun</label>
+      <div class="satir">
+        <input id="soru" name="soru" maxlength="300" autocomplete="off" placeholder="Uzayda ağlarsan ne olur?">
+        <button type="submit" id="gonder">Houston'a sor</button>
+      </div>
+    </form>
+
+    <div class="ornekler" id="ornekler">
+      <button type="button">Uzayda ağlarsan ne olur?</button>
+      <button type="button">Astronotlar tuvaletini nasıl yapıyor?</button>
+      <button type="button">Sabah kalkınca ne yapıyorlar?</button>
+      <button type="button">Mars'a ne zaman gideceğiz?</button>
+    </div>
+
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

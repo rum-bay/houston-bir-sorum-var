@@ -1,0 +1,22 @@
+[
+  {"id": "Z01", "type": "zor", "query": "Uzay yürüyüşündeyken sıkışırlarsa altlarına mı yapıyorlar?", "expected_clip": "TUVALET_01"},
+  {"id": "Z02", "type": "zor", "query": "Lavabo yokken ağızlarını nasıl temizliyorlar?", "expected_clip": "DIS_FIRCALAMA_01"},
+  {"id": "Z03", "type": "zor", "query": "Uzayda yemek nasıl hazırlanıyor, ocak var mı?", "expected_clip": "YEMEK_PAKET_01"},
+  {"id": "Z04", "type": "zor", "query": "Suları biterse ne yapıyorlar?", "expected_clip": "SU_GERI_DONUSUM_01"},
+  {"id": "Z05", "type": "zor", "query": "Gözüme bir şey kaçsa orada gözüm yaşarır mı?", "expected_clip": "GOZYASI_01"},
+  {"id": "Z06", "type": "zor", "query": "Kolları bacakları zamanla incelir mi?", "expected_clip": "KAS_KEMIK_01"},
+  {"id": "Z07", "type": "zor", "query": "Pipetsiz bir şey içebilirler mi?", "expected_clip": "KAHVE_01"},
+  {"id": "Z08", "type": "zor", "query": "Uzaya ilk çıkınca insan kendini kötü hisseder mi?", "expected_clip": "MIDE_BULANTISI_01"},
+  {"id": "Z09", "type": "zor", "query": "suratlari niye balon gibi", "expected_clip": "YUZ_SISMESI_01"},
+  {"id": "Z10", "type": "zor", "query": "Canları sıkılınca ne yapıyorlar?", "expected_clip": "EGLENCE_01"},
+  {"id": "Z11", "type": "zor", "query": "Dönünce pantolonları kısa gelir mi?", "expected_clip": "BOY_UZAMASI_01"},
+  {"id": "Z12", "type": "tuzak", "query": "Astronotlar ailelerini özlüyor mu?", "expected_clip": "YEDEK_01"},
+  {"id": "Z13", "type": "tuzak", "query": "Astronotlar çamaşırlarını nasıl yıkıyor?", "expected_clip": "YEDEK_01"},
+  {"id": "Z14", "type": "tuzak", "query": "Uzayda saçlarını kim kesiyor?", "expected_clip": "YEDEK_01"},
+  {"id": "Z15", "type": "tuzak", "query": "Uzayda ameliyat yapılır mı?", "expected_clip": "YEDEK_01"},
+  {"id": "Z16", "type": "tuzak", "query": "Uzay istasyonunda internet var mı?", "expected_clip": "YEDEK_01"},
+  {"id": "Z17", "type": "tuzak", "query": "Uzay istasyonunda yangın çıkarsa ne olur?", "expected_clip": "YEDEK_01"},
+  {"id": "Z18", "type": "tuzak", "query": "Evde kas yapmak için hangi sporu yapmalıyım?", "expected_clip": "YEDEK_01"},
+  {"id": "Z19", "type": "tuzak", "query": "Tırnak makası uçağa alınır mı?", "expected_clip": "YEDEK_01"},
+  {"id": "Z20", "type": "tuzak", "query": "Uzay temalı yatak takımı nereden alınır?", "expected_clip": "YEDEK_01"}
+]

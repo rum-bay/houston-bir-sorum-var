@@ -1,0 +1,181 @@
+{
+  "fallback_id": "YEDEK_01",
+  "support_id": "DESTEK_NOTU",
+  "clips": [
+    {
+      "clip_id": "YEMEK_MENU_01", "kind": "clip", "group": "Yemek ve su", "lang": "tr", "channel": "NTV",
+      "source_url": "https://www.youtube.com/watch?v=npsN_NPXOxs", "start_s": 549, "end_s": 578,
+      "title": "Uzayda ne yenir, günde kaç öğün?",
+      "transcript": "Özet: Gezeravcı günde üç öğün beslendiklerini, yemek ve içecekleri görevden önce gıda mühendisleriyle deneyerek seçtiklerini anlatıyor.",
+      "tags": ["yemek", "menü", "öğün", "beslenme", "içecek seçimi", "kalori"],
+      "keywords": ["ne yiyor", "ne yer", "ne yenir", "kac ogun", "ogun", "beslen", "menu"]
+    },
+    {
+      "clip_id": "YEMEK_PAKET_01", "kind": "clip", "group": "Yemek ve su", "lang": "tr", "channel": "Anadolu Ajansı",
+      "source_url": "https://www.youtube.com/watch?v=VQKIL_NZXYM", "start_s": 248, "end_s": 283,
+      "title": "Uzay yemekleri nasıl paketlenir ve hazırlanır?",
+      "transcript": "Özet: Yiyeceklerin çoğu kurutulmuş gidiyor. Kırıntı sorunu yüzünden lavaş tercih ediliyor, paketlere sıcak su eklenip bekleniyor.",
+      "tags": ["kurutulmuş yiyecek", "paket", "kırıntı", "ekmek yerine lavaş", "yemek hazırlama", "sıcak su ekleme"],
+      "keywords": ["kurutul", "kirinti", "paket", "ekmek", "lavas"]
+    },
+    {
+      "clip_id": "SU_GERI_DONUSUM_01", "kind": "clip", "group": "Yemek ve su", "lang": "tr", "channel": "euronews (Türkçe)",
+      "source_url": "https://www.youtube.com/watch?v=gE-rpjta8OY", "start_s": 328, "end_s": 352,
+      "title": "İçme suyu nereden geliyor, idrar geri dönüşür mü?",
+      "transcript": "Özet: Suyun büyük bölümü geri dönüştürülüyor, buna idrar da dahil. Astronot, bugünkü kahvenin dünkü kahveyle aynı su olduğunu söylüyor.",
+      "tags": ["içme suyu", "geri dönüşüm", "idrar", "arıtma", "su kaynağı"],
+      "keywords": ["idrar", "geri donus", "sidik", "icme suyu", "aritma"]
+    },
+    {
+      "clip_id": "KAHVE_01", "kind": "clip", "group": "Yemek ve su", "lang": "en", "channel": "NASA Johnson",
+      "source_url": "https://www.youtube.com/watch?v=KKEDMgFyTmc", "start_s": 18, "end_s": 58,
+      "title": "Uzayda kahve nasıl içilir?",
+      "transcript": "Özet: Kahve genelde poşetten pipetle içiliyor. Astronot Don Pettit'in tasarladığı özel fincan, sıvıyı yüzey gerilimiyle içinde tutuyor.",
+      "tags": ["kahve", "çay", "fincan", "bardak", "pipet", "sıcak içecek içme"],
+      "keywords": ["kahve", "fincan", "bardak"]
+    },
+    {
+      "clip_id": "OZLENEN_YEMEK_01", "kind": "clip", "group": "Yemek ve su", "lang": "tr", "channel": "NTV",
+      "source_url": "https://www.youtube.com/watch?v=npsN_NPXOxs", "start_s": 612, "end_s": 637,
+      "title": "Gezeravcı uzayda en çok hangi yemeği özledi?",
+      "transcript": "Özet: Gezeravcı Türk mutfağından söz ediyor ve en çok güveci özlediğini söylüyor.",
+      "tags": ["özlenen yemek", "güveç", "Türk mutfağı", "özlem"],
+      "keywords": ["yemegi ozle", "yemek ozle", "yemekleri ozle", "yemeklerini ozle", "guvec"]
+    },
+    {
+      "clip_id": "UYKU_01", "kind": "clip", "group": "Uyku ve hijyen", "lang": "tr", "channel": "tabii resmi",
+      "source_url": "https://www.youtube.com/watch?v=5wHlBAH2YZ0", "start_s": 0, "end_s": 42,
+      "title": "Uzayda nasıl uyunur?",
+      "transcript": "Özet: Gezeravcı uzayda her yerin yatak olabildiğini, uyurken başka yere sürüklenmemek için uyku tulumunu sabitlediklerini gösteriyor.",
+      "tags": ["uyku", "uyumak", "uyku tulumu", "yatak", "yastık"],
+      "keywords": ["uyuy", "uyun", "uyur", "uyku", "uyuma", "yatak", "tulum"]
+    },
+    {
+      "clip_id": "TUVALET_01", "kind": "clip", "group": "Uyku ve hijyen", "lang": "tr", "channel": "Anadolu Ajansı",
+      "source_url": "https://www.youtube.com/watch?v=VQKIL_NZXYM", "start_s": 450, "end_s": 470,
+      "title": "Uzayda tuvalet nasıl yapılır?",
+      "transcript": "Özet: Vakumlu tuvalet kullanılıyor ve oturunca kemerle bağlanılıyor. İstasyon dışındaki uzun görevlerde yetişkin bezi takılıyor.",
+      "tags": ["tuvalet", "klozet", "vakum", "çiş", "kaka", "yetişkin bezi"],
+      "keywords": ["tuvalet", "klozet", "kaka"]
+    },
+    {
+      "clip_id": "BANYO_SAC_01", "kind": "clip", "group": "Uyku ve hijyen", "lang": "tr", "channel": "Anadolu Ajansı",
+      "source_url": "https://www.youtube.com/watch?v=VQKIL_NZXYM", "start_s": 469, "end_s": 485,
+      "title": "Uzayda duş alınır mı, saç nasıl yıkanır?",
+      "transcript": "Özet: Duş yok. Astronotlar nemli havluyla siliniyor, saçlarını birkaç damla su ve özel şampuanla yıkıyor.",
+      "tags": ["duş", "banyo", "saç yıkama", "şampuan", "nemli havlu", "yıkanmak"],
+      "keywords": ["banyo", "dus al", "sampuan", "sac yika", "saclarini yika", "yikan"]
+    },
+    {
+      "clip_id": "DIS_FIRCALAMA_01", "kind": "clip", "group": "Uyku ve hijyen", "lang": "en", "channel": "Canadian Space Agency",
+      "source_url": "https://www.youtube.com/watch?v=3bCoGC532p8", "start_s": 110, "end_s": 136,
+      "title": "Uzayda diş nasıl fırçalanır, macun ne olur?",
+      "transcript": "Özet: Chris Hadfield dişlerini fırçaladıktan sonra tükürecek lavabo olmadığı için macunu yutuyor.",
+      "tags": ["diş fırçalama", "diş macunu", "macunu yutmak", "tükürmek", "ağız temizliği"],
+      "keywords": ["dis firca", "dislerini", "dis macun"]
+    },
+    {
+      "clip_id": "TIRNAK_01", "kind": "clip", "group": "Uyku ve hijyen", "lang": "en", "channel": "Canadian Space Agency",
+      "source_url": "https://www.youtube.com/watch?v=xICkLB3vAeU", "start_s": 24, "end_s": 59,
+      "title": "Uzayda tırnak nasıl kesilir?",
+      "transcript": "Özet: Chris Hadfield kesilen parçalar etrafa uçmasın diye tırnaklarını havayı içine çeken bir havalandırma deliğinin üstünde kesiyor.",
+      "tags": ["tırnak kesme", "tırnak makası", "havalandırma", "kişisel bakım"],
+      "keywords": ["tirnak"]
+    },
+    {
+      "clip_id": "GOZYASI_01", "kind": "clip", "group": "Beden ve sağlık", "lang": "en", "channel": "Canadian Space Agency",
+      "source_url": "https://www.youtube.com/watch?v=P36xhtpw0Lg", "start_s": 31, "end_s": 75,
+      "title": "Uzayda ağlarsan ne olur?",
+      "transcript": "Özet: Chris Hadfield gözüne su damlatarak gösteriyor: gözyaşı aşağı akmıyor, gözün üstünde büyüyen bir su topu oluyor.",
+      "tags": ["ağlamak", "gözyaşı", "gözün yaşarması", "göz sulanması", "su topu"],
+      "keywords": ["agla", "gozyas", "goz yas"]
+    },
+    {
+      "clip_id": "YUZ_SISMESI_01", "kind": "clip", "group": "Beden ve sağlık", "lang": "tr", "channel": "NTV",
+      "source_url": "https://www.youtube.com/watch?v=npsN_NPXOxs", "start_s": 343, "end_s": 360,
+      "title": "Astronotların yüzü neden şişer?",
+      "transcript": "Özet: Gezeravcı, yer çekimi olmayınca vücut sıvılarının yukarı çıktığını ve yüzünün bu yüzden şiş göründüğünü anlatıyor.",
+      "tags": ["yüz şişmesi", "şişkinlik", "vücut sıvıları", "kan dolaşımı"],
+      "keywords": ["yuzu sis", "yuz sis", "yuzleri", "sisiyor", "sismis"]
+    },
+    {
+      "clip_id": "KAS_KEMIK_01", "kind": "clip", "group": "Beden ve sağlık", "lang": "tr", "channel": "NTV",
+      "source_url": "https://www.youtube.com/watch?v=npsN_NPXOxs", "start_s": 360, "end_s": 387,
+      "title": "Uzayda kaslar ve kemikler neden zayıflar?",
+      "transcript": "Özet: Gezeravcı, iskelet ve kaslar yük taşımadığı için kemik yoğunluğunun ve kas kütlesinin zamanla azaldığını söylüyor.",
+      "tags": ["kas erimesi", "kemik yoğunluğu", "zayıflama", "güç kaybı"],
+      "keywords": ["kas kayb", "kaslar", "kas erime", "kemik"]
+    },
+    {
+      "clip_id": "MIDE_BULANTISI_01", "kind": "clip", "group": "Beden ve sağlık", "lang": "en", "channel": "Canadian Space Agency",
+      "source_url": "https://www.youtube.com/watch?v=LzlG9efOg1A", "start_s": 13, "end_s": 71,
+      "title": "Uzayda mide bulanır mı, kusunca ne olur?",
+      "transcript": "Özet: Chris Hadfield uzaya ilk çıkışta bedenin şaşırdığını ve mide bulantısı yaptığını anlatıyor, özel kusma torbasını gösteriyor.",
+      "tags": ["mide bulantısı", "kusmak", "uzay tutması", "baş dönmesi", "kusma torbası", "hastalanmak"],
+      "keywords": ["mide", "bulanti", "kusuyor", "kusma", "kusar", "kusunca"]
+    },
+    {
+      "clip_id": "BOY_UZAMASI_01", "kind": "clip", "group": "Beden ve sağlık", "lang": "tr", "channel": "Anadolu Ajansı",
+      "source_url": "https://www.youtube.com/watch?v=VQKIL_NZXYM", "start_s": 187, "end_s": 202,
+      "title": "Uzayda boy uzar mı?",
+      "transcript": "Özet: Kemik ve kasların üzerindeki basınç değiştiği için astronotların boyu uzayda birkaç santimetre uzayabiliyor.",
+      "tags": ["boy uzaması", "santimetre", "omurga", "uzun boylu"],
+      "keywords": ["boyu uza", "boy uza", "boylari", "boyumuz"]
+    },
+    {
+      "clip_id": "SPOR_01", "kind": "clip", "group": "İş ve eğlence", "lang": "tr", "channel": "Anadolu Ajansı",
+      "source_url": "https://www.youtube.com/watch?v=VQKIL_NZXYM", "start_s": 201, "end_s": 222,
+      "title": "Uzayda nasıl spor yapılır?",
+      "transcript": "Özet: Ağırlık olmadığı için özel aletler kullanılıyor. Koşu bandı ve bisiklette astronotlar kendilerini alete sabitliyor.",
+      "tags": ["spor", "egzersiz", "koşu bandı", "bisiklet", "ağırlık çalışması", "antrenman"],
+      "keywords": ["spor", "egzersiz", "antrenman", "kosu band"]
+    },
+    {
+      "clip_id": "EGLENCE_01", "kind": "clip", "group": "İş ve eğlence", "lang": "tr", "channel": "T24",
+      "source_url": "https://www.youtube.com/watch?v=kq1u4bvPWUQ", "start_s": 160, "end_s": 188,
+      "title": "Uzayda nasıl eğlenilir, boş zamanda ne yapılır?",
+      "transcript": "Özet: Gezeravcı dışarı çıkıp oynayamadıklarını, oyun alanlarının dünyayı izledikleri kubbe penceresi olduğunu anlatıyor.",
+      "tags": ["eğlence", "boş zaman", "oyun", "can sıkıntısı", "pencereden dünyayı izlemek", "kubbe"],
+      "keywords": ["eglen", "bos zaman", "canlari sikil"]
+    },
+    {
+      "clip_id": "SUZULME_01", "kind": "clip", "group": "İş ve eğlence", "lang": "tr", "channel": "T24",
+      "source_url": "https://www.youtube.com/watch?v=kq1u4bvPWUQ", "start_s": 226, "end_s": 276,
+      "title": "Uzayda insanlar neden havada süzülür?",
+      "transcript": "Özet: Gezeravcı ayaklarını yerden kesip süzülmeyi gösteriyor. Yukarı aşağı kavramının olmadığını, ufak bir dokunuşla hareket ettiklerini söylüyor.",
+      "tags": ["süzülme", "uçmak", "havada durmak", "yer çekimsiz hareket", "zıplamak"],
+      "keywords": ["suzul", "ucuyor", "havada dur"]
+    },
+    {
+      "clip_id": "GUNLUK_PROGRAM_01", "kind": "clip", "group": "İş ve eğlence", "lang": "tr", "channel": "NTV",
+      "source_url": "https://www.youtube.com/watch?v=npsN_NPXOxs", "start_s": 667, "end_s": 692,
+      "title": "Astronotların günü nasıl başlar?",
+      "transcript": "Özet: Gezeravcı işten iki saat önce uyanıp kahvaltı yaptığını, dosyaları incelediğini ve güne kontrol merkeziyle planlama toplantısıyla başladığını anlatıyor.",
+      "tags": ["günlük program", "sabah rutini", "uyanma", "kahvaltı", "toplantı", "çalışma düzeni"],
+      "keywords": ["kacta kalk", "kacta uyan", "gunluk program", "sabah rutin", "bir gun nasil"]
+    },
+    {
+      "clip_id": "GECE_GUNDUZ_01", "kind": "clip", "group": "İş ve eğlence", "lang": "tr", "channel": "T24",
+      "source_url": "https://www.youtube.com/watch?v=kq1u4bvPWUQ", "start_s": 317, "end_s": 355,
+      "title": "Uzay istasyonunda gece ve gündüz ne kadar sürer?",
+      "transcript": "Özet: İstasyon dünyanın etrafını 90 dakikada dönüyor. Bu yüzden yaklaşık her 45 dakikada bir gündüzden geceye geçiliyor.",
+      "tags": ["gece gündüz", "gün doğumu", "gün kaç saat", "istasyonun hızı", "dünyanın etrafında tur"],
+      "keywords": ["gece gunduz", "gun dogumu", "dunyanin etrafinda", "kac tur"]
+    },
+    {
+      "clip_id": "YEDEK_01", "kind": "fallback", "group": "Yedek", "lang": "tr", "channel": "T24",
+      "source_url": "https://www.youtube.com/watch?v=kq1u4bvPWUQ", "start_s": 852, "end_s": 876,
+      "title": "Yedek: bu sorunun klibi yok",
+      "transcript": "Özet: Bir çocuk 'uzaylı görseydin ne derdin' diye soruyor. Gezeravcı henüz görmediğini, görseydi çocuğun selamını ileteceğini söylüyor.",
+      "tags": ["uzay istasyonunda günlük yaşam dışındaki her soru", "listedeki kliplerin hiçbiri cevap vermiyor"],
+      "keywords": []
+    },
+    {
+      "clip_id": "DESTEK_NOTU", "kind": "note", "group": "Destek", "lang": "tr",
+      "title": "Bu soruya klip oynatmıyoruz",
+      "note": "Zor bir an yaşıyor olabilirsin. Kendine zarar verme düşüncen varsa hemen 112'yi ara ya da en yakın acil servise git. Güvendiğin birine şimdi haber ver, yalnız kalma.",
+      "tags": [],
+      "keywords": []
+    }
+  ]
+}
