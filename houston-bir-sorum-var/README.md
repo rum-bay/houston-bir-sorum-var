@@ -3,7 +3,7 @@
 Uzayda günlük yaşamı soruyorsun, sistem cevabın verildiği **hazır video anını** (10-60 sn) oynatıyor. Soru anında metin, ses veya video üretilmiyor.
 
 -- **Canlı uygulama:** https://VERCEL-ADRESIN.vercel.app
-- **Demo video:** https://youtu.be/VIDEO-KODUN
+
 - **Sözleşme ve eşikler:** [SPEC.md](SPEC.md)
 - **Ölçümler:** [eval_report.md](eval_report.md)
 
